@@ -1,0 +1,124 @@
+.about-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  gap: 40px;
+  padding: 20px 40px;
+}
+
+.about-left {
+  flex: 1;
+  min-width: 320px;
+}
+.signature-drink {
+  font-family: 'Georgia', serif;
+  color: #5a3e1b;
+  background-color: #fff8f0;
+  border: 2px solid #d3a87c;
+  border-radius: 10px;
+  padding: 20px;
+  width: 100%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+.about-image {
+  max-width: 400px;
+  flex-shrink: 0;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+}
+
+/* New styles for customer reviews box */
+.customer-reviews {
+  border: 2px solid #d3a87c; /* warm coffee tone */
+  background-color: #fff8f0;
+  padding: 20px;
+  border-radius: 10px;
+  margin: 20px 0;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  font-family: 'Georgia', serif;
+}
+
+.customer-reviews h2 {
+  text-align: center;
+  color: #7b4f24;
+  margin-bottom: 15px;
+}
+
+.review-card {
+  border-left: 4px solid #d3a87c;
+  padding-left: 15px;
+  margin: 15px 0;
+  font-style: italic;
+  color: #5a3e1b;
+  line-height: 1.4;
+}
+
+.review-card h4 {
+  font-weight: bold;
+  font-style: normal;
+  color: #7b4f24;
+  text-align: right;
+  margin-top: 8px;
+}
+
+/* Styles for signature drink */
+.signature-drink {
+  margin-top: 30px;
+  font-family: 'Georgia', serif;
+  color: #5a3e1b;
+  background-color: #fff8f0;
+  border: 2px solid #d3a87c;
+  border-radius: 10px;
+  padding: 20px; /* reduced from 20px */
+  width: 100%;    /* reduced from 100% */
+  max-width: 693px; /* limit max width */
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: center;
+}
+
+
+.signature-drink h3 {
+  color: #7b4f24;
+  margin-bottom: 10px;
+}
+
+/* Coffee quote styles */
+.coffee-quote {
+  margin-top: 40px;
+  font-style: italic;
+  color: #5a3e1b;
+  font-family: 'Georgia', serif;
+  text-align: center;
+  width: 100%;
+}
+
+.coffee-quote blockquote {
+  font-size: 1.3rem;
+  margin-bottom: 5px;
+}
+
+.coffee-quote p {
+  font-weight: bold;
+  color: #7b4f24;
+  margin: 0;
+}
+.about-image2 {
+  max-width: 400px;
+  flex-shrink: 0;
+  margin-top: 20px;
+}
+
+.about-image2 img {
+  width: 100%;
+  border-radius: 10px;
+  object-fit: cover;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+

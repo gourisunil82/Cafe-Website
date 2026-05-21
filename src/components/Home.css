@@ -1,0 +1,24 @@
+.img {
+  width: 100%;
+  height: auto;
+  max-height: 400px;
+  object-fit: cover;
+  opacity: 0.8;
+}
+.caffe-sera-logo {
+  font-family: 'Prata', serif;
+  font-size: 3rem;
+  letter-spacing: 1px;
+  color: #3e2e2e;
+}
+body{
+    background-color: beige;
+}
+p{
+  font-size: 25px;
+  color: #74512D;
+}
+.location{
+  color: #4E1F00;
+  
+}
